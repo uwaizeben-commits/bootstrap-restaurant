@@ -1,0 +1,115 @@
+.navbar{
+    display: flex;
+    background-color: #d1f8b9;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.navbar :hover{
+    color: rgb(158, 204, 240);
+}
+
+.navbar a{
+    text-decoration: none;
+    color: rgb(15, 14, 14);
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+}
+
+.navbar li{
+    padding: 0 10px;
+}
+
+.hero{
+    text-align: center;
+    font-family: cursive;
+    padding: 10rem 0 10rem 0;
+    background-image: url(h1_hero.png);
+}
+
+.hero-text{
+    color: rgb(219, 188, 240);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.hero button{
+    background-color: #d1f8b9;
+    border: none;
+    height: 40px;
+    width: 150px;
+    border-top-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-weight: 900;
+    color: black;
+}
+
+.hero :hover{
+    color: rgb(158, 204, 240);
+}
+
+.grid-header{
+    text-align: center;
+    font-family: cursive;
+    padding: 10rem 0 5rem 0;
+}
+
+.food{
+    text-align: center;
+    font-family: cursive;
+    padding: 0 0 10rem 0; 
+}
+
+.container-fluid{
+    background-color: #e2f4d7;
+    padding: 10rem 0 10rem 0;
+    text-align: center;
+    font-family: cursive;
+}
+
+.about-text{
+    padding: 15rem 0 15rem 0;
+    font-weight: bold;
+    font-size: medium;
+}
+
+.form{
+    text-align: center;
+    font-family: cursive;
+    padding: 10rem 0 10rem 0;
+    display: block;
+    color: black;
+    background-image: url(section_bg01.png);
+}
+
+.form label{
+    font-weight: bold;
+    font-size: large;
+    height: 50px;
+    width: 100px;
+    border-radius: 50px;
+    background-color: #d1f8b9;
+    color: black
+}
+
+.form :hover{
+    color: rgb(158, 204, 240);
+}
+
+.footer{
+    text-align: center;
+    font-family: cursive;
+    padding: 10rem 10rem 10rem 10rem;
+    background-color: #141514;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.socials img{
+    width: 150px;
+    height: 100px;
+}
